@@ -1,0 +1,1 @@
+<h1><?= htmlspecialchars($titre) ?></h1>
