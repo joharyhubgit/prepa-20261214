@@ -1,0 +1,11 @@
+{
+    "require": {
+        "flightphp/core": "^3.19"
+    },
+    "autoload": {
+        "psr-4": {
+            "app\\controllers\\": "app/controllers/",
+            "app\\models\\": "app/models/"
+        }
+    }
+}
