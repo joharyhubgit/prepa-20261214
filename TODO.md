@@ -29,8 +29,8 @@
 
 | Partie                                 | Progression (cases cochées / total) |
 | -------------------------------------- | ----------------------------------- |
-| 0. Préparation                         | 6/ 6                                |
-| 1. Conception de la base               | / 8                                 |
+| 0. Préparation                         | 6/ 6                                 |
+| 1. Conception de la base               | 8/ 8                                |
 | 2. Jeu de données de test              | / 6                                 |
 | 3. Saisie des tournées                 | / 5                                 |
 | 4. Requêtes : bénéfices et rentabilité | / 6                                 |
@@ -54,29 +54,29 @@
 
 ## 1. Conception de la base de données
 
-| ✔   | Tâche                                                                                              | Qui | Statut  | Remarque |
-| --- | -------------------------------------------------------------------------------------------------- | --- | ------- | -------- |
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |     | À faire |          |
-| [ ] | Modèle conceptuel de données (MCD) dessiné                                                         |     | À faire |          |
-| [ ] | Modèle logique de données (MLD) rédigé                                                             |     | À faire |          |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  |     | À faire |          |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             |     | À faire |          |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    |     | À faire |          |
-| [ ] | Table des pannes de moto (date de début, date de fin)                                              |     | À faire |          |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          |     | À faire |          |
+| ✔   | Tâche                                                                                              | Qui       | Statut  | Remarque |
+| --- | -------------------------------------------------------------------------------------------------- | --------- | ------- | -------- |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | ETU004743 | fini | RAS      |
+| [x] | Modèle conceptuel de données (MCD) dessiné                                                         | ETU004743 | fini | RAS      |
+| [x] | Modèle logique de données (MLD) rédigé                                                             | ETU004743 | fini | RAS      |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | ETU004743 | fini | RAS      |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | ETU004816 | fini | RAS      |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | ETU004816 | fini | RAS      |
+| [x] | Table des pannes de moto (date de début, date de fin)                                              | ETU004743 | fini | RAS      |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | ETU004816 | fini | RAS      |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
 ## 2. Jeu de données de test
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| ✔   | Tâche                                                                         | Qui | Statut  | Remarque |
+| --- | ----------------------------------------------------------------------------- | --- | ------- | -------- |
+| [ ] | Script `insert_data.sql` créé                                                 |     | À faire |          |
+| [ ] | Au moins 4 motos et 4 livreurs                                                |     | À faire |          |
+| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances         |     | À faire |          |
+| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour      |     | À faire |          |
+| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents |     | À faire |          |
+| [ ] | Pannes insérées, dont une qui chevauche deux mois                             |     | À faire |          |
 
 ## 3. Saisie des tournées
 
