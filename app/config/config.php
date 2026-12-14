@@ -2,7 +2,7 @@
 return [
     'db' => [
         'host' => 'localhost',
-        'name' => 'livraison',
+        'name' => 'cooperative',
         'user' => 'root',
         'pass' => '',
     ],
